@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Hand+Pre:wght@400..700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    list-style: none;
+}
+body{
+    font-family: "Edu NSW ACT Hand Pre", cursive;
+    background-color: #ffeafb;
+}
+
+nav{
+    background-image: url(glieter.jpg);
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+
+}
+
+nav ul li a{
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 20px;
+}
+
+nav ul li a:hover{
+    background-image: url(glieter.jpg);
+    transition: background 0.3s ease-in-out, color 0.3s ease-in-out;
+    color: white;
+}
+
+section{
+    height: 100vh;
+    text-align: center;
+}
+
+section.section1 div.direita img{
+    width: 500px;
+}
+
+section.section1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    color: whitesmoke   ;
+}
+
+section.section1 div.esquerda,
+section.section1 div.direita{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+section.section1 div.esquerda{
+    background-color: #fcc0f1 ;
+    border-right: 2px solid #281a26;
+}
+h1{
+    font-size: 40px;
+    width: 70%;
+    color: #4c2c47;
+}
+p{
+    width: 60%;
+}
+
+section.section2{
+    background-color: #ffeafb;
+    display: grid;
+    place-items: center;
+}
+
+section.section2 div.galeria{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+div.galeria img{
+    height: 350px;
+    object-fit: cover;
+}
+
+section.section3 {
+    display: grid;
+    place-items: center;
+}
+
+section.section3 div.forms{
+    display: grid;
+    background-color: #faaaed;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 400px;
+}
+section.section4 {
+    display: grid;
+    place-items: center;
+}
+
+table{
+    background-color: #f793e8;
+    width: 500px;
+    height: 500px;
+}
+
+form{
+    display: grid;
+    gap: 10px;
+}
+
+input{
+    background-color: #f793e8;;
+    color: #4c2c47;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+footer{
+    background-color: #9b5291;
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+    display: grid;
+    place-items: center;
+    padding: 30px;
+}
+
+footer p {
+    font-weight: bold;
+}
+
+ul li a{
+    box-shadow: 0px 0px 0px #ffeafb;
+    transition: opacity 0.5s ease, box-shadow 0.5s ease;
+}
+
+ul li a:hover{
+    box-shadow: 0px 0px 50px #ffeafb;
+    transition: opacity 0.5s ease, box-shadow 0.5s ease;
+}
+
+h2{
+    color: #4c2c47;
+}
+
+div.direita img{
+    height: 500px;
+    object-fit: cover;
+}
